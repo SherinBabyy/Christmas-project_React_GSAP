@@ -27,7 +27,6 @@
   font-size: 20px;
 }
 
-/* Book cover */
 
 .book-cover {
   background-color: #54252A;
@@ -54,7 +53,7 @@
 }
 
 
-/* Inner pages */
+
 .book-page {
   box-sizing: border-box;
   padding: 16px;

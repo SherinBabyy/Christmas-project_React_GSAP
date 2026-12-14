@@ -13,7 +13,7 @@ function Snowfall() {
 
   return (
     <>
-      {/* Distant snow */}
+    
       <SnowfallEffect
         snowflakeCount={100}
         radius={[0.4, 1.2]}
@@ -23,7 +23,7 @@ function Snowfall() {
         style={{ ...baseStyle, zIndex: 1 }}
       />
 
-      {/* Middle snow */}
+    
       <SnowfallEffect
         snowflakeCount={45}
         radius={[1, 2.5]}
@@ -37,7 +37,7 @@ function Snowfall() {
         }}
       />
 
-      {/* Foreground snow */}
+   
       <SnowfallEffect
         snowflakeCount={12}
         radius={[2.5, 5]}

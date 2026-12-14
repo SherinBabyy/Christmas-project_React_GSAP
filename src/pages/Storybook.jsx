@@ -79,7 +79,7 @@ function Storybook() {
         drawShadow={true}
       >
 
-        {/* Front cover */}
+     
 
        <Page cover>
   <img
@@ -88,7 +88,7 @@ function Storybook() {
     className="cover-image"
   />
 </Page>
-        {/* Title page */}
+  
 
         <Page>
            
@@ -98,7 +98,6 @@ function Storybook() {
           <p>A journey through centuries of Christmas wonder.</p>
         </Page>
 
-        {/* Contents */}
      
         <Page>
           <h2>Contents</h2>
@@ -168,7 +167,7 @@ function Storybook() {
           </p>
         </Page>
 
-        {/* Back cover */}
+      
 
       <Page cover className="back-cover">
   <img
