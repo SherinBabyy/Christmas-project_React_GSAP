@@ -1,0 +1,31 @@
+ {
+  "mary":{
+   "name": "Mary — The Blessed Mother",
+    "story": "Chosen by God to be the mother of Jesus, Mary welcomed His divine plan with faith and humility. In the quiet of Bethlehem, she brought into the world a child who would become a symbol of hope and salvation for all humanity."
+  },
+
+  "joseph": {
+   "name": "Joseph — The Earthly Father",
+    "story": "A humble carpenter and the earthly father of Jesus, Joseph stood beside Mary with unwavering faith and devotion. He protected his family through uncertainty and hardship, reminding us that true love is found in courage, sacrifice and care."
+  },
+
+  "jesus": {
+   "name": "Baby Jesus — The Light of the World",
+    "story": "Born in a humble manger in Bethlehem, Jesus Christ, the Son of God, came into the world bringing hope, peace and salvation. His birth marks the heart of Christmas — a celebration of divine love and the promise of new beginnings."
+  },
+
+  "angel": {
+   "name": "Gabriel — The Heavenly Messenger",
+    "story": "Sent by God, the angel Gabriel brought Mary the miraculous news that she would give birth to the Son of God. His message of faith and divine promise reminds us that even the most extraordinary stories can begin with a simple act of trust."
+  },
+
+  "shepherd": {
+   "name": "The Shepherds — Witnesses of Wonder",
+    "story": "On a quiet night beneath the stars, humble shepherds received the joyful news of Christ's birth from an angel. Leaving their flocks behind, they journeyed to Bethlehem, becoming some of the first witnesses to the miracle of Christmas."
+  },
+
+ "threeKings": {
+   "name": "The Three Kings — Seekers of the Light",
+    "story": "Guided by a wondrous star, the Three Wise Men travelled from distant lands to honour the newborn Jesus. Traditionally known as Melchior, Caspar and Balthazar, they offered gifts of gold, frankincense and myrrh, symbolising kingship, divinity and sacrifice."
+  }
+}

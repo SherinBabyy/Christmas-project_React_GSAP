@@ -1,0 +1,52 @@
+.home{
+   background-image: linear-gradient(
+    rgba(0, 0, 0, 0.35),
+    rgba(0, 0, 0, 0.35)
+  ), url('../assets/heroImg.png');
+
+  background-size: cover;
+  background-position:center bottom;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;  
+    position: relative;
+
+}
+
+.hero-content{
+   background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #d6f1ff 25%,
+    #6ca5c9 50%,
+    #e7f8ff 70%,
+    #a8d8f0 85%,
+    #477ba1 100%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+
+  filter:
+    drop-shadow(0 3px 0 #315d85)
+    drop-shadow(0 0 12px #a8d8f050);
+}
+
+.hero-content {
+  animation: fadeIn 5s ease-in-out 1s both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

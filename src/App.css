@@ -1,0 +1,41 @@
+.journey {
+  position: relative;
+  overflow: clip;
+}
+
+.fog-divider {
+  position: relative;
+  height: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.fog-divider::before {
+  content: "";
+  position: absolute;
+  top: -130px;
+  left: 0;
+  width: 100%;
+  height: 260px;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #8faac34d 25%,
+    #b7cddd 50%,
+    #8faac34d 75%,
+    transparent
+  );
+
+  filter: blur(20px);
+  animation: fogDrift 8s ease-in-out infinite alternate;
+}
+
+@keyframes fogDrift {
+  from {
+    transform: scaleY(0.85);
+  }
+  to {
+    transform: scaleY(1.15);
+  }
+}

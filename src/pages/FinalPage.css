@@ -1,0 +1,106 @@
+.ending {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: url('../assets/endingBg.png') center / cover no-repeat;
+}
+
+.final-tree {
+  position: absolute;
+  right: 3%;
+  bottom: 12%;
+  height: 76vh;
+}
+
+.christmas-tree {
+  height: 100%;
+  width: auto;
+  display: block;
+  filter: grayscale(1) brightness(0.45);
+  transition: filter 3s ease-in-out;
+}
+
+.lit .christmas-tree {
+  filter: grayscale(0) brightness(1.1)
+    drop-shadow(0 0 25px #ffc85740);
+}
+
+.tree-star {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 75px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+   outline: none;
+  opacity: 0;
+pointer-events: none;
+}
+
+.tree-star img {
+  width: 100%;
+  display: block;
+  filter: drop-shadow(0 0 12px #D6F1FF);
+  transition: filter 2s ease;
+   width: 100%;
+  display: block;
+  filter: drop-shadow(0 0 12px #D6F1FF);
+  transition: filter 2s ease;
+  animation: snowflakePulse 2s ease-in-out infinite;
+}
+
+.lit .tree-star img {
+  animation: none;
+  filter: drop-shadow(0 0 15px gold)
+          drop-shadow(0 0 30px gold);
+}
+
+.ending-message {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  width: 45%;
+  transform: translateY(-50%);
+  text-align: center;
+  color: #D6F1FF;
+  animation: messageReveal 2s ease;
+}
+
+.ending-message h2 {
+  font-family: "Mountains of Christmas", cursive;
+  font-size: 65px;
+}
+
+.ending-message p {
+  font-family: "Love Ya Like A Sister", cursive;
+  font-size: 25px;
+  line-height: 1.7;
+}
+
+.lit .ending-message h2 {
+  color: #FFE4A3;
+  text-shadow: 0 0 20px #FFD70080;
+}
+
+@keyframes messageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-40%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+@keyframes snowflakePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+}

@@ -1,0 +1,24 @@
+.music-button {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  background: transparent;
+  border: none;
+  color: #B69B68;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 100;
+  transition: color 0.4s ease;
+}
+
+.music-button:hover {
+  color: #FFE4A3;
+}
+.music-button:hover {
+  box-shadow: 0 0 15px #B69B6860;
+}
+
+.music-button.playing {
+  color: #FFE4A3;
+  box-shadow: 0 0 15px #B69B6880;
+}

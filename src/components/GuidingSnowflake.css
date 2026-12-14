@@ -1,0 +1,42 @@
+.guiding-snowflake {
+  position: absolute;
+  top: 15vh;
+  left: calc(50% - 45px);
+  width: 90px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.guiding-snowflake img {
+  display: block;
+  width: 100%;
+
+  filter:
+    drop-shadow(0 0 3px #ffffff)
+    drop-shadow(0 0 10px #b9e8ff)
+    drop-shadow(0 0 22px #80caff80);
+
+  animation: crystal-spin 25s linear infinite,
+             crystal-glow 4s ease-in-out infinite;
+}
+
+@keyframes crystal-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes crystal-glow {
+  0%, 100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guiding-snowflake img {
+    animation: none;
+  }
+}
